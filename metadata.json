@@ -1,0 +1,6 @@
+{
+  "name": "Lavadero",
+  "description": "Sistema integral de gestión y reservas online para lavadero de vehículos con Supabase y PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
